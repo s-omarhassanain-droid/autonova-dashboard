@@ -1,0 +1,10 @@
+AutoNova Motors dashboard - how to run
+1. Install: pip install flask pandas sqlalchemy openpyxl
+2. (Optional) rebuild data: python build_data.py   (creates autonova_data.xlsx and demo.db)
+3. Start: python server.py
+4. Open http://127.0.0.1:5000  (internet needed: amCharts loads from its CDN)
+
+Remote deployment on Render
+1. Upload the extracted files and folders to a GitHub repository. Keep render.yaml, server.py and demo.db at the repository root.
+2. In Render choose New > Blueprint, connect this repository and deploy.
+3. Open the web service URL and append /api/meta to check the factory and product data.
